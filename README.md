@@ -1,73 +1,89 @@
-# Chaithanya Are — Portfolio
+# 🚀 Chaithanya Reddy – Developer Portfolio
 
-A high-end scrollytelling portfolio built with Next.js 14, Framer Motion, and HTML5 Canvas.
+This is my personal developer portfolio built to showcase my skills, projects, and experience in software engineering and problem solving.
 
-## Tech Stack
+## 👨‍💻 About Me
 
-- **Framework**: Next.js 14 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Canvas**: HTML5 Canvas (image sequence rendering)
+I am a Computer Science student with a strong focus on **C++ programming, Data Structures, and Algorithms**. I enjoy solving complex problems and building efficient software systems.
 
-## Setup
+I am actively improving my skills through hands-on projects, coding practice, and real-world simulations.
 
-### 1. Install dependencies
+---
 
-```bash
-npm install
-```
+## 🛠 Tech Stack
 
-### 2. Add your image sequence
+* **Languages:** C++
+* **Core Concepts:** Data Structures & Algorithms, OOP
+* **Tools:** Git, GitHub
+* **Other Skills:** Problem Solving, Critical Thinking, Team Collaboration
 
-Place your WebP frames in the `/public/sequence/` folder.
+---
 
-Files must be named:
-```
-frame_00_delay-0.067s.webp
-frame_01_delay-0.067s.webp
-...
-frame_88_delay-0.067s.webp
-```
+## 📂 Projects
 
-(89 frames total, 00–88)
+Here are some of the key projects included in my journey:
 
-> **Tip**: Use FFmpeg or a GIF-to-WebP tool to extract frames from a video/GIF.
+* 🔹 **Live Code Compiler & Analyzer**
+  A system to compile and analyze code in real-time.
 
-### 3. Run dev server
+* 🔹 **Timestamp-based Data Logger**
+  Logs and manages data efficiently using time-based tracking.
 
-```bash
-npm run dev
-```
+* 🔹 **Smart Parking Availability System**
+  Helps users find parking spaces dynamically.
 
-Open [http://localhost:3000](http://localhost:3000)
+* 🔹 **Inter-University Ride Sharing Platform**
+  A platform designed to connect students for ride sharing.
 
-## Customizing
+---
 
-- **Your info** lives in each component file under `/components/`
-- **Colors** are in `app/globals.css` — change `--accent` for a different color theme
-- **Frame count** — change `TOTAL_FRAMES` in `components/ScrollyCanvas.tsx`
-- **Overlay text** — edit the `Overlay` function inside `ScrollyCanvas.tsx`
+## 💼 Experience
 
-## Getting image frames from a video
+**JP Morgan Chase & Co. – Software Engineering Virtual Experience (Forage)**
 
-```bash
-# Extract frames from a video at ~15fps
-ffmpeg -i your-video.mp4 -vf fps=15 -vcodec libwebp public/sequence/frame_%02d_delay-0.067s.webp
+* Worked with financial datasets and visualized stock price data
+* Improved application functionality and data display
+* Applied C++ and DSA concepts in practical scenarios
+* Used Git for version control and collaboration
 
-# Or from a GIF
-ffmpeg -i animation.gif public/sequence/frame_%02d_delay-0.067s.webp
-```
+---
 
-## Build
+## 🎓 Education
 
-```bash
-npm run build
-npm start
-```
+**B.Tech in Computer Science Engineering**
+Gokaraju Rangaraju Institute of Engineering (GRIET), Hyderabad
+Expected Graduation: 2028
+GPA: 8.3
 
-## Deploy
+---
 
-Push to GitHub and deploy on **Vercel** (zero config):
-1. Connect repo on vercel.com
-2. Deploy — done ✓
+## 📜 Certifications
+
+* HackerRank Skill Certificate – Problem Solving (Advanced)
+* JP Morgan Chase & Co. Software Engineering Virtual Experience
+
+---
+
+## 🌱 Currently Learning
+
+* Artificial Intelligence & Machine Learning (Fundamentals)
+* Advanced Data Structures & Algorithms
+
+---
+
+## 📫 Contact
+
+* 📧 Email: [arechaithanya06@gmail.com](mailto:arechaithanya06@gmail.com)
+* 🔗 LinkedIn: https://linkedin.com/in/chaithanyareddy06
+* 💻 GitHub: https://github.com/arechaithanya
+* 🧠 LeetCode: https://leetcode.com/u/ChayTrains/
+
+---
+
+## ⚡ Why This Portfolio?
+
+This portfolio represents my journey as a developer — from learning fundamentals to applying them in real-world scenarios. I focus on building strong problem-solving skills and writing efficient, clean code.
+
+---
+
+⭐ If you like this project, feel free to star the repo!
